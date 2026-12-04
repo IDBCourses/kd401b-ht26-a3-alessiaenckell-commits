@@ -71,3 +71,7 @@ button:hover {
   background-color: var(--accent300);
   color: var(--primary800);
 }
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+}

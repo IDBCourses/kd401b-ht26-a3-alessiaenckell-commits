@@ -72,3 +72,19 @@ button:hover {
   background-color: var(--accent800);
   color: var(--primary300);
 }
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+}
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 1rem;
+}
