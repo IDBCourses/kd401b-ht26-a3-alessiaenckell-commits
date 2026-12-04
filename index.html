@@ -80,6 +80,7 @@
             Want to talk about a project, a collaboration or an internship? Send
             me a message and I'll get back to you.
           </p>
+          </div>
           
           
       <form action="https://formspree.io/f/xwlbewgp" method="post">
@@ -90,9 +91,16 @@
         <input type="email" id="email" name="email" required /><br />
 
         <label for="message">Send a message</label>
-        <input type="message" id="message" name="message" />
+        <textarea
+        id="message" 
+        name="message"
+        rows="5"
+        required
+        aria-describedby="message-help" ></textarea>
+        <p id="message-help">helper text</p>
+        <button id="send" type="submit">Send</button>
       </form>
-      <button id="send" type="button">Send</button>
+      
 
       <!-- Optional: Sidebar with related content -->
       <aside>
