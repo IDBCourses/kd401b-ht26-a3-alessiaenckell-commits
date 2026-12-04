@@ -27,7 +27,7 @@
         <ul>
           <li><a href="index.html">Work</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#form" class="skip-link">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -72,6 +72,27 @@
           <p>Comment 1: Great post!</p>
         </section>
       </article>
+      <main id="form"></main>
+ <section id="contact" aria-labelledby="contact-heading">
+        <div id="contact-start">
+          <h2 id="contact-heading">Get in touch</h2>
+          <p>
+            Want to talk about a project, a collaboration or an internship? Send
+            me a message and I'll get back to you.
+          </p>
+          
+          
+      <form action="https://formspree.io/f/xwlbewgp" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required /><br />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required /><br />
+
+        <label for="message">Send a message</label>
+        <input type="message" id="message" name="message" />
+      </form>
+      <button id="send" type="button">Send</button>
 
       <!-- Optional: Sidebar with related content -->
       <aside>
